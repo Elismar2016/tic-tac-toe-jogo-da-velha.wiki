@@ -5,7 +5,8 @@
 ***
 Aqui voce pode baixar os executaveis e as paginas web , e seus codigos, seja bem vindo!
 :+1: Welcome! here You can download the source code. the web pages and Applications.
-:1234: duvidas/some doubts call me +55 68 999845951
+:1234: -> duvidas/some doubts call me +55 68 999845951
 ***
-> if you have some information contact us
-thank you.
+> if you have some information contact us:100:
+thank you.:+1:
+ 
