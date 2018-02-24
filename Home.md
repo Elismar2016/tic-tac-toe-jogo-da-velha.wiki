@@ -3,6 +3,8 @@
 
 `come on!`[Elismar2016](https://github.com/Elismar2016)
 ***
+Aqui voce pode baixar os executaveis e as paginas web , e seus codigos, seja bem vindo!
+Welcome! here You can download the source code. the web pages and Applications.
 duvidas/some doubts call me +55 68 999845951
 ***
 > if you have some information contact us
